@@ -50,6 +50,9 @@ export default async function ImprintPage({
       <h2>{copy.seat}</h2>
       <p>{formatCompanyAddress()}</p>
 
+      <h2>{copy.registry}</h2>
+      <p>{copy.registryBody}</p>
+
       <h2>{copy.shareholder}</h2>
       <p>{company.soleShareholder}</p>
 

@@ -14,39 +14,21 @@ import {
 const stageMedia = [
   {
     id: "existing" as const,
-    imageLabel: "IMAGE REQUIRED — FINCA EXISTING",
-    alt: "Existing historic Mallorcan finca at Can Caramany",
+    imageLabel: "Heritage character",
+    alt: "Historic Mallorcan finca — stone, timber and tiled roofs at Can Caramany",
     src: "/images/can-caramany/historic-finca/finca-existing-exterior.jpg",
   },
   {
     id: "study" as const,
-    imageLabel: "IMAGE REQUIRED — HISTORIC STUDY 01",
+    imageLabel: "Original proposal",
     alt: "Original architectural proposal for the Can Caramany finca, north façade",
     src: "/images/can-caramany/property-03/vision/facade.jpg",
   },
   {
     id: "vision" as const,
-    imageLabel: "IMAGE REQUIRED — CONCEPTUAL VISION",
+    imageLabel: "Conceptual vision",
     alt: "Conceptual visualization of the historic finca terrace and pool",
     src: "/images/can-caramany/property-03/vision/pool.jpg",
-  },
-] as const;
-
-const details = [
-  {
-    label: "IMAGE REQUIRED — FINCA STONE DETAIL",
-    alt: "Close-up of historic stone masonry at the Can Caramany finca",
-    src: "/images/can-caramany/historic-finca/finca-detail-stone.jpg",
-  },
-  {
-    label: "IMAGE REQUIRED — FINCA DOOR DETAIL",
-    alt: "Historic door detail of the Mallorcan finca",
-    src: "/images/can-caramany/historic-finca/finca-detail-door.jpg",
-  },
-  {
-    label: "IMAGE REQUIRED — FINCA OPENING",
-    alt: "Architectural opening in the historic finca structure",
-    src: "/images/can-caramany/historic-finca/finca-detail-opening.jpg",
   },
 ] as const;
 
@@ -102,18 +84,6 @@ export function HistoricFincaSection() {
               ))}
             </div>
 
-            <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3">
-              {details.map((item) => (
-                <ImagePlaceholder
-                  key={item.label}
-                  label={item.label}
-                  alt={item.alt}
-                  src={item.src}
-                  aspect="aspect-square"
-                  sizes="(max-width: 640px) 45vw, 200px"
-                />
-              ))}
-            </div>
             <Link
               href={localePath(locale, "/properties/property-iii")}
               className="mt-10 inline-flex border border-[var(--color-charcoal)] px-7 py-3.5 text-[11px] uppercase tracking-[0.22em] text-[var(--color-charcoal)] transition-colors hover:bg-[var(--color-charcoal)] hover:text-[var(--color-white)]"

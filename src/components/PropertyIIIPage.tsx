@@ -108,24 +108,11 @@ export function PropertyIIIPage() {
               <p className="mt-8 text-base leading-[1.85] text-[var(--color-deep-olive)]">
                 {content.existing.copy}
               </p>
-              <div className="mt-10 grid grid-cols-3 gap-3">
-                {images.details.map((item) => (
-                  <div key={item.src}>
-                    <ImagePlaceholder
-                      label={page.existing}
-                      alt={propertyCopy.imageAlt}
-                      src={item.src}
-                      aspect="aspect-square"
-                      sizes="(max-width: 1024px) 30vw, 180px"
-                    />
-                  </div>
-                ))}
-              </div>
             </FadeIn>
             <FadeIn delay={0.08} className="lg:col-span-7">
               <ImagePlaceholder
                 label={page.existing}
-                alt={propertyCopy.imageAlt}
+                alt={images.existing.alt}
                 src={images.existing.src}
                 aspect="aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5]"
                 sizes="(max-width: 1024px) 100vw, 55vw"
@@ -133,7 +120,7 @@ export function PropertyIIIPage() {
               <div className="mt-5">
                 <ImagePlaceholder
                   label={page.existing}
-                  alt={propertyCopy.imageAlt}
+                  alt={images.annex.alt}
                   src={images.annex.src}
                   aspect="aspect-[16/9]"
                   sizes="(max-width: 1024px) 100vw, 55vw"

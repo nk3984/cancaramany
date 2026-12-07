@@ -7,7 +7,7 @@ export const propertyIIIContent = {
   headline: "The historic heart of Can Caramany.",
   lead: "Original stone, tiled roofs and a landscape that has grown around the house for generations — the finca that gives the estate its name.",
   overview:
-    "This is the soul of Can Caramany: a genuine Mallorcan finca, weathered and irreplaceable, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — country living of real presence, with annexes, terrace and pool. The documentation references a Consell de Mallorca assent of 6 April 2009; corresponding Ayuntamiento permission was not documented, and the project was later deferred. The drawings remain a starting point, not a current building right.",
+    "This is the soul of Can Caramany: a genuine Mallorcan finca, rare and irreplaceable, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — country living of real presence, with annexes, terrace and pool. The documentation references a Consell de Mallorca assent of 6 April 2009; corresponding Ayuntamiento permission was not documented, and the project was later deferred. The drawings remain a starting point, not a current building right.",
   facts: [
     { label: "Land", value: "64,455 m²" },
     { label: "Scale", value: "15.93 acres" },
@@ -89,34 +89,14 @@ export const propertyIIIImages = {
   },
   existing: {
     src: "/images/can-caramany/historic-finca/finca-existing-exterior.jpg",
-    alt: "Existing historic finca at the heart of Property III",
-    label: "IMAGE REQUIRED — FINCA EXISTING",
+    alt: "Historic Mallorcan finca — stone, timber and tiled roofs at Property III",
+    label: "Heritage character",
   },
   annex: {
-    src: "/images/can-caramany/historic-finca/finca-annex-barn.jpg",
-    alt: "Historic annex and agricultural buildings of the Mallorcan finca",
+    src: "/images/can-caramany/historic-finca/finca-annex-original.jpg",
+    alt: "Historic stone annex with traditional timber doors",
     label: "Historic annex",
   },
-  details: [
-    {
-      src: "/images/can-caramany/historic-finca/finca-detail-stone.jpg",
-      alt: "Stone masonry of the historic finca",
-      label: "IMAGE REQUIRED — FINCA STONE DETAIL",
-      caption: "Stone",
-    },
-    {
-      src: "/images/can-caramany/historic-finca/finca-detail-door.jpg",
-      alt: "Historic door of the Mallorcan finca",
-      label: "IMAGE REQUIRED — FINCA DOOR DETAIL",
-      caption: "Original openings",
-    },
-    {
-      src: "/images/can-caramany/historic-finca/finca-detail-opening.jpg",
-      alt: "Architectural opening in the historic finca structure",
-      label: "IMAGE REQUIRED — FINCA OPENING",
-      caption: "Agricultural character",
-    },
-  ],
   vision: [
     {
       src: "/images/can-caramany/property-03/vision/facade.jpg",
@@ -170,8 +150,8 @@ export const propertyIIIImages = {
       alt: "Existing historic finca exterior at Property III",
     },
     {
-      src: "/images/can-caramany/historic-finca/finca-detail-stone.jpg",
-      alt: "Stone masonry detail of the historic finca",
+      src: "/images/can-caramany/historic-finca/finca-annex-original.jpg",
+      alt: "Historic stone annex at Property III",
     },
     {
       src: "/images/can-caramany/landscape/landscape-holm-oaks.jpg",

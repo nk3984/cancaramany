@@ -103,7 +103,10 @@ export const de: Dictionary = {
     p2: "Für das Haus wurde eine vollständige Sanierung gezeichnet: eine Landresidenz von echter Präsenz, mit Annexbauten, Terrasse und Pool. Die Finca bleibt die architektonische Seele von Can Caramany — und ein durchdachter Ausgangspunkt für ihr nächstes Kapitel.",
     cta: "Grundstück III entdecken",
     stages: {
-      existing: { label: "Bestand", note: null },
+      existing: {
+        label: "Charakter",
+        note: "Heritage-Präsenz — Stein, Holz, Ziegeldächer.",
+      },
       study: {
         label: "Originaler Vorschlag",
         note: "Historische Sanierungsstudie.",
@@ -330,7 +333,7 @@ export const de: Dictionary = {
         "Heritage im Herzen des Anwesens",
       ],
       overview:
-        "Grundstück III ist die Seele des Anwesens: die historische mallorquinische Finca, verwittert und authentisch, eingebettet in mehr als fünfzehn Acres Steineichen, Mandeln und Trockensteinmauern. Für das Haus wurde eine umfassende Sanierung gezeichnet — eine Landresidenz von echter Präsenz, mit Annexbauten, Terrasse und Pool. Die Finca steht als architektonisches Herz von Can Caramany.",
+        "Grundstück III ist die Seele des Anwesens: die historische mallorquinische Finca, selten und authentisch, eingebettet in mehr als fünfzehn Acres Steineichen, Mandeln und Trockensteinmauern. Für das Haus wurde eine umfassende Sanierung gezeichnet — eine Landresidenz von echter Präsenz, mit Annexbauten, Terrasse und Pool. Die Finca steht als architektonisches Herz von Can Caramany.",
       landscape:
         "Ein längliches, unregelmäßiges Grundstück mit Nord-Süd-Ausrichtung und einer sanften Neigung von etwa 7–11 %. Trockensteinmauern, Steineichen, ein trockener Torrente und Gebäude im flacheren Teil des Landes formen eine unverkennbar mallorquinische Umgebung.",
       architecture:
@@ -443,7 +446,7 @@ export const de: Dictionary = {
     headline: "Das historische Herz von Can Caramany.",
     lead: "Originaler Stein, Ziegeldächer und eine Landschaft, die seit Generationen um das Haus gewachsen ist — die Finca, die dem Anwesen seinen Namen gibt.",
     overview:
-      "Das ist die Seele von Can Caramany: eine echte mallorquinische Finca, verwittert und unersetzlich, eingebettet in mehr als fünfzehn Acres Steineichen, Mandeln und Trockensteinmauern. Für das Haus wurde eine umfassende Sanierung gezeichnet — Landleben von echter Präsenz, mit Annexbauten, Terrasse und Pool. Die Unterlagen verweisen auf eine Zustimmung des Consell de Mallorca vom 6. April 2009. Die Zeichnungen bleiben ein durchdachter architektonischer Anfang für das nächste Kapitel des Hauses.",
+      "Das ist die Seele von Can Caramany: eine echte mallorquinische Finca, selten und unersetzlich, eingebettet in mehr als fünfzehn Acres Steineichen, Mandeln und Trockensteinmauern. Für das Haus wurde eine umfassende Sanierung gezeichnet — Landleben von echter Präsenz, mit Annexbauten, Terrasse und Pool. Die Unterlagen verweisen auf eine Zustimmung des Consell de Mallorca vom 6. April 2009. Die Zeichnungen bleiben ein durchdachter architektonischer Anfang für das nächste Kapitel des Hauses.",
     facts: [
       { label: "Land", value: "64.455 m²" },
       { label: "Maßstab", value: "15,93 Acres" },
@@ -533,7 +536,7 @@ export const de: Dictionary = {
     historicHeadline: "Ein Haus, das vor uns hier war.",
     historicCopy:
       "Im Herzen von Can Caramany steht eine traditionelle mallorquinische Finca. Ihre erhaltenen Strukturen erzählen die Geschichte des Landes und bieten einen seltenen architektonischen Anker für die Zukunft.",
-    existing: "Bestand",
+    existing: "Charakter",
     originalProposal: "Originalvorschlag",
     privateDocs: "Private Dokumentation",
     requestInfo: "Detaillierte Informationen anfordern zu Grundstück",
@@ -546,7 +549,7 @@ export const de: Dictionary = {
   },
   legal: {
     updatedLabel: "Zuletzt aktualisiert",
-    updated: "September 2026",
+    updated: "Dezember 2026",
     imprint: {
       title: "Impressum",
       metaDescription:
@@ -555,6 +558,9 @@ export const de: Dictionary = {
         "Angaben gemäß den geltenden spanischen und EU-Informationspflichten für die Website von Can Caramany.",
       operator: "Website-Betreiber",
       seat: "Sitz",
+      registry: "Handelsregister",
+      registryBody:
+        "Registro Mercantil de Palma de Mallorca, Tomo 1846, Folio 133, Hoja PM-38883, Sección 8, Inscripción 3 (17. November 2026).",
       shareholder: "Alleingesellschafter",
       administrator: "Geschäftsführer",
       contact: "Kontakt",
@@ -570,7 +576,7 @@ export const de: Dictionary = {
         {
           heading: "1. Verantwortlicher",
           body: [
-            "Verantwortlich für die über diese Website verarbeiteten personenbezogenen Daten ist die GENI BALEAR S.L.U. (GENI BALEAR S.L.), NIF/CIF B-57091464, C/ Arquitecto Francisco Casas 17, local A06, 07181 Calvià, Baleares (Illes), Spanien. E-Mail: info@cancaramany.com. Telefon: +49 170 3232013.",
+            "Verantwortlich für die über diese Website verarbeiteten personenbezogenen Daten ist die GENI BALEAR S.L.U. (GENI BALEAR S.L.), NIF/CIF B-57091464, C/ Arquitecto Francisco Casas 17, local A06, Bendinat, 07181 Calvià, Baleares (Illes), Spanien. E-Mail: info@cancaramany.com. Telefon: +49 170 3232013.",
           ],
         },
         {

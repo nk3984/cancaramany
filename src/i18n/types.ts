@@ -289,6 +289,8 @@ export type Dictionary = {
       intro: string;
       operator: string;
       seat: string;
+      registry: string;
+      registryBody: string;
       shareholder: string;
       administrator: string;
       contact: string;

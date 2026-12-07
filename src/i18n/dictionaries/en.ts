@@ -103,7 +103,10 @@ export const en: Dictionary = {
     p2: "A full rehabilitation was drawn for the house: a country residence of real presence, with annexes, terrace and pool. The finca remains the architectural soul of Can Caramany — and a considered starting point for its next chapter.",
     cta: "Discover Property III",
     stages: {
-      existing: { label: "Existing", note: null },
+      existing: {
+        label: "Character",
+        note: "Heritage presence — stone, timber, tiled roofs.",
+      },
       study: {
         label: "Original Proposal",
         note: "Historic rehabilitation study.",
@@ -329,7 +332,7 @@ export const en: Dictionary = {
         "Heritage at the heart of the estate",
       ],
       overview:
-        "Property III is the soul of the estate: the historic Mallorcan finca, weathered and authentic, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — a country residence of real presence, with annexes, terrace and pool. The finca stands as the architectural heart of Can Caramany.",
+        "Property III is the soul of the estate: the historic Mallorcan finca, rare and authentic, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — a country residence of real presence, with annexes, terrace and pool. The finca stands as the architectural heart of Can Caramany.",
       landscape:
         "An elongated, irregular landholding with a north–south orientation and a gentle slope of approximately 7–11%. Dry-stone walls, holm oaks, a dry torrent and buildings set in the flatter portion of the land shape a distinctly Mallorcan setting.",
       architecture:
@@ -442,7 +445,7 @@ export const en: Dictionary = {
     headline: "The historic heart of Can Caramany.",
     lead: "Original stone, tiled roofs and a landscape that has grown around the house for generations — the finca that gives the estate its name.",
     overview:
-      "This is the soul of Can Caramany: a genuine Mallorcan finca, weathered and irreplaceable, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — country living of real presence, with annexes, terrace and pool. The documentation references a Consell de Mallorca assent of 6 April 2009. The drawings remain a considered architectural beginning for the house’s next chapter.",
+      "This is the soul of Can Caramany: a genuine Mallorcan finca, rare and irreplaceable, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — country living of real presence, with annexes, terrace and pool. The documentation references a Consell de Mallorca assent of 6 April 2009. The drawings remain a considered architectural beginning for the house’s next chapter.",
     facts: [
       { label: "Land", value: "64,455 m²" },
       { label: "Scale", value: "15.93 acres" },
@@ -531,7 +534,7 @@ export const en: Dictionary = {
     historicHeadline: "A house that was here before us.",
     historicCopy:
       "At the heart of Can Caramany stands a traditional Mallorcan finca. Its surviving structures tell the story of the land and offer a rare architectural anchor for the future.",
-    existing: "Existing",
+    existing: "Character",
     originalProposal: "Original Proposal",
     privateDocs: "Private Documentation",
     requestInfo: "Request detailed information for Property",
@@ -544,7 +547,7 @@ export const en: Dictionary = {
   },
   legal: {
     updatedLabel: "Last updated",
-    updated: "September 2026",
+    updated: "December 2026",
     imprint: {
       title: "Imprint",
       metaDescription:
@@ -553,6 +556,9 @@ export const en: Dictionary = {
         "Information pursuant to applicable Spanish and EU information requirements for the website of Can Caramany.",
       operator: "Website operator",
       seat: "Registered seat",
+      registry: "Commercial register",
+      registryBody:
+        "Registro Mercantil de Palma de Mallorca, Tomo 1846, Folio 133, Hoja PM-38883, Sección 8, Inscripción 3 (17 November 2026).",
       shareholder: "Sole shareholder",
       administrator: "Administrator",
       contact: "Contact",
@@ -568,7 +574,7 @@ export const en: Dictionary = {
         {
           heading: "1. Controller",
           body: [
-            "The controller responsible for personal data processed via this website is GENI BALEAR S.L.U. (GENI BALEAR S.L.), NIF/CIF B-57091464, C/ Arquitecto Francisco Casas 17, local A06, 07181 Calvià, Baleares (Illes), Spain. Email: info@cancaramany.com. Phone: +49 170 3232013.",
+            "The controller responsible for personal data processed via this website is GENI BALEAR S.L.U. (GENI BALEAR S.L.), NIF/CIF B-57091464, C/ Arquitecto Francisco Casas 17, local A06, Bendinat, 07181 Calvià, Baleares (Illes), Spain. Email: info@cancaramany.com. Phone: +49 170 3232013.",
           ],
         },
         {

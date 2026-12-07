@@ -124,7 +124,7 @@ export const properties: Property[] = [
       "Former rehabilitation proposal",
     ],
     overview:
-      "Property III is the soul of the estate: the historic Mallorcan finca, weathered and authentic, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — a country residence of real presence, with annexes, terrace and pool. The project was later deferred. The finca stands. The drawings remain a starting point, not a current building right.",
+      "Property III is the soul of the estate: the historic Mallorcan finca, rare and authentic, set in more than fifteen acres of oaks, almonds and dry-stone walls. A comprehensive rehabilitation was drawn for the house — a country residence of real presence, with annexes, terrace and pool. The project was later deferred. The finca stands. The drawings remain a starting point, not a current building right.",
     landscape:
       "An elongated, irregular landholding with a north–south orientation and a gentle slope of approximately 7–11%. Dry-stone walls, holm oaks, a dry torrent and buildings set in the flatter portion of the land shape a distinctly Mallorcan setting.",
     architecture: arch.architectureIii,
